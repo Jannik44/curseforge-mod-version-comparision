@@ -17,3 +17,7 @@ after you have done that you can run the script from the folder by using
 it will visit the mod sites and pull the version data, after it finished you can open the output file "mods.html" in your browser  
   
 if you have isses or want another feature feel free to open a github issue  
+
+## 📄 License
+
+[PolyForm Noncommercial 1.0.0](LICENSE) – free for private and other non-commercial use. Commercial use (e.g. selling it, or using it in a commercial product or service) requires my written permission – please [open an issue](https://github.com/Jannik44/curseforge-mod-version-comparision/issues) to ask.
